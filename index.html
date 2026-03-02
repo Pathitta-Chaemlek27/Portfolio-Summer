@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <header>
+      <div class="container navbar">
+        <h2 class="logo">My Portfolio</h2>
+
+        <!-- Hamburger -->
+        <div class="hamburger" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" style="color: #6c63ff">หน้าแรก</a></li>
+          <li><a href="about.html">ประวัติส่วนตัว</a></li>
+          <li><a href="services.html">ผลงานของฉัน</a></li>
+        </ul>
+      </div>
+    </header>
+
+ <section class="about">
+  <div class="container about-content">
+
+    <div class="about-text">
+      <h2>เกี่ยวกับฉัน</h2>
+      <p>
+        สวัสดีค่ะ หนูชื่อ นางสาว ปทิตตา แจ่มเล็ก 
+        ศึกษาอยู่วิทยาลัยอาชีวศึกษานครปฐม 
+        ฉันมีความสนใจด้านการออกแบบและพัฒนาเว็บไซต์ที่ทันสมัย
+        เน้นประสบการณ์ผู้ใช้งาน (UX) และการออกแบบที่สวยงาม
+      </p>
+    </div>
+
+    <div class="about-image">
+      <img src="https://i.pinimg.com/736x/ec/02/ef/ec02ef958320afee32b98ed16d2a4db7.jpg" alt="profile">
+    </div>
+
+  </div>
+</section>
+
+  </div>
+</section>
+
+    <section>
+      <div class="container">
+        <h2>ผลงานของฉัน</h2>
+        <div class="grid">
+          <div class="card">
+            <img src="https://i.pinimg.com/736x/ae/49/bf/ae49bfad283540f16dd8b33a4683411d.jpg" alt="portfolio1" />
+            <h4>เว็บไซต์ร้านค้าออนไลน์</h4>
+          </div>
+          <div class="card">
+            <img src="https://i.pinimg.com/1200x/bd/1a/0f/bd1a0fcdc03cbd79d200e4468e368743.jpg" alt="portfolio2" />
+            <h4>เว็บไซต์บริษัท</h4>
+          </div>
+          <div class="card">
+            <img src="https://i.pinimg.com/736x/62/08/cb/6208cb96bc343c233193ae7418655233.jpg" alt="portfolio3" />
+            <h4>Landing Page</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>ทักษะของฉัน</h2>
+        <ul class="skill-list">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>React</li>
+          <li>UI/UX Design</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="testimonials">
+      <div class="container">
+        <h2>รีวิวจากลูกค้า</h2>
+        <p>"บริการดีมาก ออกแบบเว็บไซต์สวยและใช้งานง่าย"</p>
+        <strong>- คุณปทิตตา แจ่มเล็ก</strong>
+      </div>
+    </section>
+
+    <footer class="footer">
+  <div class="container footer-grid">
+
+    <!-- ข้อมูลติดต่อ -->
+    <div class="footer-contact">
+      <h4>ติดต่อเรา</h4>
+      <p>123 ถนนตัวอย่าง กรุงเทพฯ</p>
+
+      <div class="map-container">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3874.318048816503!2d100.06692717589569!3d13.819930795710924!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30e2e5c243cc7c87%3A0x1e2896260e30270a!2z4Lin4Li04LiX4Lii4Liy4Lil4Lix4Lii4Lit4Liy4LiK4Li14Lin4Lio4Li24LiB4Lip4Liy4LiZ4LiE4Lij4Lib4LiQ4Lih!5e0!3m2!1sth!2sth!4v1772476030086!5m2!1sth!2sth"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+
+    <!-- โซเชียล -->
+    <div class="footer-social">
+      <h4>ติดตามเรา</h4>
+      <div class="social-icons">
+        <a href="#">
+          <img src="https://cdn-icons-png.flaticon.com/24/733/733547.png" alt="facebook" />
+        </a>
+        <a href="#">
+          <img src="https://cdn-icons-png.flaticon.com/24/733/733558.png" alt="instagram" />
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 My Portfolio | Designed by Pathitta</p>
+  </div>
+</footer>
+
+    <script>
+      function toggleMenu() {
+        document.getElementById("navLinks").classList.toggle("active");
+      }
+    </script>
+
+  </body>
+</html>

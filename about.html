@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ประวัติส่วนตัว</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <header>
+      <div class="container navbar">
+        <h2 class="logo">My Portfolio</h2>
+
+        <!-- Hamburger -->
+        <div class="hamburger" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <!-- ✅ ใส่ id -->
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">หน้าแรก</a></li>
+          <li><a href="about.html" style="color: #6c63ff">ประวัติส่วนตัว</a></li>
+          <li><a href="services.html">ผลงานของฉัน</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container">
+        <h1>ประวัติส่วนตัว</h1>
+        <a href="index.html" class="btn">กลับหน้าหลัก</a>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>ประวัติและประสบการณ์</h2>
+        <p>
+          เราเป็นทีมงานนักออกแบบและพัฒนาเว็บไซต์ที่มุ่งเน้นการสร้างสรรค์เว็บไซต์ที่ทันสมัย
+          ใช้งานง่าย และตอบโจทย์ความต้องการของลูกค้า ทั้งเว็บไซต์บริษัท
+          ร้านค้าออนไลน์ และ Landing Page
+        </p>
+      </div>
+    </section>
+
+    <section class="testimonials">
+      <div class="container">
+        <h2>วิสัยทัศน์ของเรา</h2>
+        <p>
+          มุ่งมั่นพัฒนาเว็บไซต์ที่มีคุณภาพสูง รองรับทุกอุปกรณ์ (Responsive Design)
+          และสร้างประสบการณ์ที่ดีที่สุดให้กับผู้ใช้งาน
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>จุดเด่นของเรา</h2>
+        <div class="grid">
+          <div class="card">
+            <h4>ออกแบบทันสมัย</h4>
+            <p>ดีไซน์สวย เรียบง่าย ดูมืออาชีพ</p>
+          </div>
+          <div class="card">
+            <h4>รองรับมือถือ</h4>
+            <p>Responsive ทุกอุปกรณ์</p>
+          </div>
+          <div class="card">
+            <h4>ดูแลหลังการขาย</h4>
+            <p>พร้อมให้คำปรึกษาเสมอ</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+       <footer class="footer">
+  <div class="container footer-grid">
+
+    <!-- ข้อมูลติดต่อ -->
+    <div class="footer-contact">
+      <h4>ติดต่อเรา</h4>
+      <p>123 ถนนตัวอย่าง กรุงเทพฯ</p>
+
+      <div class="map-container">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3874.318048816503!2d100.06692717589569!3d13.819930795710924!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30e2e5c243cc7c87%3A0x1e2896260e30270a!2z4Lin4Li04LiX4Lii4Liy4Lil4Lix4Lii4Lit4Liy4LiK4Li14Lin4Lio4Li24LiB4Lip4Liy4LiZ4LiE4Lij4Lib4LiQ4Lih!5e0!3m2!1sth!2sth!4v1772476030086!5m2!1sth!2sth"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+
+    <!-- โซเชียล -->
+    <div class="footer-social">
+      <h4>ติดตามเรา</h4>
+      <div class="social-icons">
+        <a href="#">
+          <img src="https://cdn-icons-png.flaticon.com/24/733/733547.png" alt="facebook" />
+        </a>
+        <a href="#">
+          <img src="https://cdn-icons-png.flaticon.com/24/733/733558.png" alt="instagram" />
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 My Portfolio | Designed by Pathitta</p>
+  </div>
+</footer>
+
+    <script>
+      function toggleMenu() {
+        document.getElementById("navLinks").classList.toggle("active");
+      }
+    </script>
+
+  </body>
+</html>
